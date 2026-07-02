@@ -1,0 +1,4 @@
+fastapi
+google-cloud-firestore
+google-cloud-aiplatform
+uvicorn
